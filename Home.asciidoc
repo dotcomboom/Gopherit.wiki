@@ -1,0 +1,3 @@
+Welcome to the Gopherit wiki!
+
+Here will be the place for Gopherit documentation and some information about Gopher itself.
