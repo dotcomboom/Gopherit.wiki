@@ -8,7 +8,7 @@ body {
 pre {
   /* all gophermap text */
   font-family: monospace;
- /* you can replace "monospace" with whatever font you desire surrounded by ' characters */
+  line-height: 0;
 }
 .i {
   /* inline text */
